@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammad Dzakwan Darrell Rifqi | Personal Page</title>
+  <meta name="description"
+    content="Personal website & portfolio of Mohammad Dzakwan Darrell Rifqi. S1 Information Technology student at Telkom University. Web Developer, IoT, and Robotics Enthusiast.">
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container">
+      <a href="#" class="logo text-gradient">Darrell.</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#experience">Pengalaman</a></li>
+        <li><a href="#achievements">Prestasi</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="hero-subtitle">Halo, Saya</p>
+        <h1 class="hero-title">Mohammad Dzakwan <br><span class="text-gradient">Darrell Rifqi</span></h1>
+        <p class="hero-description">
+          Mahasiswa Teknologi Informasi dari Universitas Telkom yang berkomitmen tinggi dalam mengembangkan diri.
+          Memiliki minat mendalam pada <strong>Web Development</strong>, <strong>Internet of Things (IoT)</strong>, dan
+          <strong>Robotika</strong>.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Hubungi Saya <i data-lucide="send"></i></a>
+          <a href="./CV_M.Dzakwan%20Darrell%20Rifqi.pdf" download="CV_M_Dzakwan_Darrell_Rifqi.pdf"
+            class="btn btn-secondary">
+            Unduh CV <i data-lucide="download"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-container">
+        <div class="hero-image-wrapper">
+          <img src="profile.jpg" alt="Mohammad Dzakwan Darrell Rifqi" class="hero-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Education Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Tentang & <span class="text-gradient">Pendidikan</span></h2>
+        <p class="section-subtitle">Kenali saya lebih dekat serta riwayat akademis saya.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-info glass-panel">
+          <h3>Mengembangkan Inovasi Lewat Kode</h3>
+          <p>
+            Sebagai mahasiswa IT, saya selalu tertantang untuk menciptakan inovasi teknologi yang berguna bagi
+            masyarakat luas. Saya memiliki kemampuan kepemimpinan yang baik, dapat bekerja sama secara solid di dalam
+            tim, serta memiliki keterampilan <i>public speaking</i>.
+          </p>
+          <p>
+            Dengan bekal ketertarikan di pemrograman web dan robotika, saya terus mengasah diri baik melalui kegiatan
+            akademis, magang, maupun riset laboratorium.
+          </p>
+          <div style="margin-top: 25px;">
+            <a href="./CV_M.Dzakwan%20Darrell%20Rifqi.pdf" target="_blank" class="btn btn-secondary"
+              style="padding: 10px 20px;">
+              Lihat CV Versi PDF <i data-lucide="external-link"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="education-timeline">
+          <div class="timeline-item glass-panel">
+            <div class="timeline-date">2023 - Sekarang</div>
+            <h4 class="timeline-title">S1 Teknologi Informasi</h4>
+            <div class="timeline-subtitle">Universitas Telkom, Bandung</div>
+            <div class="timeline-detail">IPK Saat Ini: 3.39 / 4.00</div>
+          </div>
+
+          <div class="timeline-item glass-panel">
+            <div class="timeline-date">2020 - 2023</div>
+            <h4 class="timeline-title">Peminatan MIPA</h4>
+            <div class="timeline-subtitle">SMAN 1 Demak, Jawa Tengah</div>
+            <div class="timeline-detail">Fokus pada Ilmu Pengetahuan Alam dan Matematika.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Riwayat <span class="text-gradient">Pengalaman</span></h2>
+        <p class="section-subtitle">Pengalaman magang profesional dan keaktifan organisasi/lab.</p>
+      </div>
+
+      <div class="tabs-container">
+        <button class="tab-btn active" onclick="switchTab('magang')">Magang Kerja</button>
+        <button class="tab-btn" onclick="switchTab('organisasi')">Organisasi & Lab</button>
+      </div>
+
+      <!-- Tab Content: Magang -->
+      <div id="magang" class="experience-content active">
+        <div class="glass-panel exp-card">
+          <div class="exp-header">
+            <span class="exp-date">Juli 2025 – Agustus 2025</span>
+            <h3 class="exp-title">Web Development</h3>
+            <div class="exp-company"><i data-lucide="briefcase"></i> Boleh Dicoba Digital, Bandung</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Membuat bagian front-end website yang interaktif dan responsif.</li>
+            <li>Mengelola serta mengaplikasikan platform e-commerce Shopify.</li>
+            <li>Mengonfigurasi dan mengelola sistem CMS WordPress untuk kebutuhan klien.</li>
+          </ul>
+        </div>
+
+        <div class="glass-panel exp-card">
+          <div class="exp-header">
+            <span class="exp-date">Mei 2024 – Juni 2024</span>
+            <h3 class="exp-title">Pengembangan & Monitoring Web</h3>
+            <div class="exp-company"><i data-lucide="briefcase"></i> Dinas Ketahanan Pangan dan Pertanian, Bandung</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Melakukan monitoring jalannya website internal "E-Selamat".</li>
+            <li>Menginput serta memvalidasi data kesehatan hewan ke dalam database website E-Selamat.</li>
+            <li>Menyusun logbook laporan kegiatan magang secara berkala dan sistematis.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tab Content: Organisasi -->
+      <div id="organisasi" class="experience-content">
+        <div class="glass-panel exp-card">
+          <div class="exp-header">
+            <span class="exp-date">September 2024 - Sekarang</span>
+            <h3 class="exp-title">Wakil Koordinator Asisten Divisi Titanium</h3>
+            <div class="exp-company"><i data-lucide="cpu"></i> EIRRG LAB, Telkom University</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Membuat serta merancang arsitektur logika program untuk robot.</li>
+            <li>Melakukan riset mendalam terkait teknologi robotika terapan.</li>
+            <li>Bekerja sama dengan Direktorat Kemahasiswaan Telkom University dalam program kerja lab.</li>
+          </ul>
+        </div>
+
+        <div class="glass-panel exp-card">
+          <div class="exp-header">
+            <span class="exp-date">Mei 2025 - Sekarang</span>
+            <h3 class="exp-title">Kepala Divisi Usher & Staff Kemahasiswaan</h3>
+            <div class="exp-company"><i data-lucide="users"></i> HMIT (Himpunan Mahasiswa Teknologi Informasi)</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Menyusun plotting penugasan tempat & deskripsi kerja untuk seluruh anggota Usher di acara Megabit 2025.
+            </li>
+            <li>Mengkoordinasi anggota usher dan bersinergi dengan pendamping mahasiswa baru.</li>
+            <li>Menjalankan berbagai program kerja bidang kemahasiswaan (Megabit, Fun IT, IT Konseling).</li>
+            <li>Menjembatani serta mewadahi aspirasi mahasiswa IT dengan pihak kemahasiswaan Fakultas Informatika.</li>
+          </ul>
+        </div>
+
+        <div class="glass-panel exp-card">
+          <div class="exp-header">
+            <span class="exp-date">Juni 2024 – April 2025</span>
+            <h3 class="exp-title">Ketua Pelaksana</h3>
+            <div class="exp-company"><i data-lucide="flag"></i> IKASEMA ROADSHOW 2025, Semarang</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Membentuk struktur organisasi kepanitiaan dan menunjuk koordinator divisi.</li>
+            <li>Memimpin koordinasi dan mengatur alur kerja di semua divisi kepanitiaan.</li>
+            <li>Berkoordinasi langsung dengan pihak kemahasiswaan Telkom University untuk perizinan dan dukungan
+              kegiatan.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Pencapaian & <span class="text-gradient">Prestasi</span></h2>
+        <p class="section-subtitle">Bukti kompetensi di bidang teknologi dan robotika kompetitif.</p>
+      </div>
+
+      <div class="achievements-grid">
+        <div class="glass-panel achievement-card">
+          <div class="achievement-icon">
+            <i data-lucide="trophy"></i>
+          </div>
+          <div class="achievement-details">
+            <h3>Robotik Futura Unpad HMTE</h3>
+            <p><strong>Jatinangor, Indonesia</strong></p>
+            <ul class="achievement-bullets">
+              <li>Meraih posisi Top 16 dari total 64 peserta berkompeten.</li>
+              <li>Mendapatkan penghargaan prestisius <strong>"Best Fastest Knockout"</strong>.</li>
+              <li>Kolaborasi riset intensif dengan Lab EIRRG dan Fakultas Teknik Elektro.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="glass-panel achievement-card">
+          <div class="achievement-icon">
+            <i data-lucide="award"></i>
+          </div>
+          <div class="achievement-details">
+            <h3>Blue Techno Fest Robotik Sumo</h3>
+            <p><strong>Bandung, Indonesia</strong></p>
+            <ul class="achievement-bullets">
+              <li>Meraih posisi Top 4 (Juara Harapan 1) dalam kompetisi robot sumo nasional.</li>
+              <li>Merancang, merakit, dan memprogram robot sumo secara mandiri dari nol bersama tim.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Keahlian & <span class="text-gradient">Tech Stack</span></h2>
+        <p class="section-subtitle">Kombinasi keahlian teknis dan kemampuan interpersonal.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Hard Skills -->
+        <div class="glass-panel skill-category">
+          <h3><i data-lucide="code-2"></i> Hard Skills</h3>
+          <div class="skills-list">
+            <span class="skill-tag">Pengembangan Web</span>
+            <span class="skill-tag">Pemrograman Robot</span>
+            <span class="skill-tag">Perangkat Keras & IoT</span>
+            <span class="skill-tag">Analisis & Manajemen Data</span>
+            <span class="skill-tag">Perakitan & Pemeliharaan Alat</span>
+          </div>
+        </div>
+
+        <!-- Software Skills -->
+        <div class="glass-panel skill-category">
+          <h3><i data-lucide="terminal"></i> Software & Bahasa</h3>
+          <div class="skills-list">
+            <span class="skill-tag">HTML & CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">GoLang</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C++ & C</span>
+            <span class="skill-tag">WordPress</span>
+            <span class="skill-tag">Shopify</span>
+            <span class="skill-tag">Microsoft Office / Excel</span>
+            <span class="skill-tag">Google Docs</span>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="glass-panel skill-category">
+          <h3><i data-lucide="sparkles"></i> Soft Skills</h3>
+          <div class="skills-list">
+            <span class="skill-tag">Public Speaking</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Kerjasama Tim (Teamwork)</span>
+            <span class="skill-tag">Manajemen Waktu</span>
+            <span class="skill-tag">Cepat Beradaptasi</span>
+            <span class="skill-tag">Kepemimpinan (Leadership)</span>
+            <span class="skill-tag">Disiplin & Motivasi Tinggi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Mari <span class="text-gradient">Hubungkan</span></h2>
+        <p class="section-subtitle">Apakah Anda tertarik berkolaborasi atau menanyakan sesuatu? Silakan hubungi saya.
+        </p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="glass-panel contact-info">
+          <h3>Informasi Kontak</h3>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i data-lucide="mail"></i></div>
+            <div class="contact-text">
+              <h4>Email</h4>
+              <p><a href="mailto:darrellrifqi22@gmail.com">darrellrifqi22@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i data-lucide="phone"></i></div>
+            <div class="contact-text">
+              <h4>WhatsApp</h4>
+              <p><a href="https://wa.me/6281390727420" target="_blank">+62 813 9072 7420</a></p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+            <div class="contact-text">
+              <h4>Lokasi Asal</h4>
+              <p>Demak, Jawa Tengah, Indonesia</p>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com/Darrellrifqi" target="_blank" class="social-btn" aria-label="GitHub"><i
+                data-lucide="github"></i></a>
+            <a href="https://linkedin.com/in/darrellrifqi/" target="_blank" class="social-btn" aria-label="LinkedIn"><i
+                data-lucide="linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="glass-panel contact-form-container">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" class="form-control" placeholder="Masukkan nama Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="Masukkan email Anda"
+                required>
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan Anda</label>
+              <textarea id="message" name="message" class="form-control" rows="5"
+                placeholder="Tuliskan pesan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Kirim Pesan <i
+                data-lucide="send"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <p class="logo text-gradient">Darrell.</p>
+      <p class="footer-text">&copy; 2026 Mohammad Dzakwan Darrell Rifqi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons & JS logic -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
